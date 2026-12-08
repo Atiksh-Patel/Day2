@@ -1,1 +1,3 @@
 Atiksh Patel
+BTTC25O1023
+Today we learn to push, pull, commit and merge.
